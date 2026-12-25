@@ -1,0 +1,20 @@
+# Секреты и временные файлы
+page.html
+
+# Папки сборки и кэш Visual Studio / CMake
+.vs/
+build/
+out/
+x64/
+x86/
+Debug/
+Release/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.exe
+*.dll
+*.pdb
+*.obj
+main/
